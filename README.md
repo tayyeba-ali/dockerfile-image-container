@@ -13,10 +13,12 @@ This repository contains two simple containerized projects as per the assignment
 `nextjs-docker/`
 
 ### Docker Desktop - Images
-![Next.js Docker Image](/images/docker%20nextjs.jpg)
+![Next.js Docker Image]![docker nextjs](https://github.com/user-attachments/assets/3186d584-350a-4abe-87b2-2f0c0301c539)
+
 
 ### Docker Desktop - Running Container
-![Next.js Running Container](/images/fastapi%20docker.png)
+![Next.js Running Container]<img width="1918" height="948" alt="fastapi docker" src="https://github.com/user-attachments/assets/5b6ac672-2674-4197-a7ce-0a2fd32fd632" />
+
 
 ### Run Locally
 ```bash
